@@ -1,4 +1,4 @@
-# 🚀 MentoriaFlow 
+# MentoriaFlow 
 ![Autor](https://img.shields.io/badge/Autor-Pietro%20Costa%20Cardoso-blue?style=flat-square&logo=github)
 ![Licença](https://img.shields.io/badge/Licença-MIT-yellow.svg?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Original%20Repo-green?style=flat-square)
@@ -10,11 +10,11 @@
 
 ---
 
-## 🇺🇸 MentoriaFlow
+## MentoriaFlow
 
 A robust Full Stack application designed for mentorship management. This project prioritizes **backend integrity**, featuring complex business rules, secure authentication, and a clean MVC architecture.
 
-### 💡 Key Features & Business Logic
+### Key Features & Business Logic
 * **Anti-Self-Scheduling:** Logic to prevent mentors from booking their own sessions.
 * **Duplication Control:** Prevents users from booking the same mentorship multiple times.
 * **Lifecycle Management:** Functional flow to "Complete" a mentorship, updating its availability status.
@@ -34,11 +34,11 @@ A robust Full Stack application designed for mentorship management. This project
 
 ---
 
-## 🇧🇷 MentoriaFlow (BR)
+## MentoriaFlow (BR)
 
 Uma aplicação Full Stack robusta para gerenciamento de mentorias. Este projeto foca na **integridade do backend**, implementando regras de negócio complexas, autenticação segura e uma arquitetura MVC limpa.
 
-### 💡 Pontos Fortes e Diferenciais
+### Pontos Fortes e Diferenciais
 * **Prevenção de Auto-agendamento:** Impede inteligentemente que um mentor agende sua própria mentoria.
 * **Controle de Duplicidade:** Verifica se o usuário já agendou aquela mentoria específica para evitar duplicatas.
 * **Ciclo de Vida:** Fluxo funcional para "Concluir" uma mentoria, alterando automaticamente o status de disponibilidade.
