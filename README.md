@@ -88,3 +88,7 @@ MentoriaFlow/
 
 Desenvolvido com dedicação por **Pietro Costa Cardoso**.  
 Se este projeto te ajudou, considere dar uma ⭐ no repositório!
+
+Link original: https://github.com/PietroCostaCardoso/MentoriaFlow
+
+Pietro Costa Cardoso. Todos os direitos reservados sob a Licença MIT.
