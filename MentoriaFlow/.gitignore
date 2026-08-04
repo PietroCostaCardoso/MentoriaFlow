@@ -1,11 +1,6 @@
 node_modules
 # Arquivos de ambiente (Proteção de dados sensíveis)
 .env
-.env.local
-.env.development.local
-.env.secret
-.env.test.local
-.env.production.local
 
 # Logs e arquivos de sistema
 npm-debug.log*
