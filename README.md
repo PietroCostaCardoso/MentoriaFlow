@@ -2,7 +2,7 @@
 > **Aviso:** Este é o repositório original do projeto MentoriaFlow. Se você encontrar este código em outro perfil sem os devidos créditos, ele foi plagiado.
 
    **Choose your language:**
-[🇺🇸 English Version](#-mentoriaflow) - [🇧🇷 Versão em Português](#-mentoriaflow-br)
+[English Version](#-mentoriaflow) - [Versão em Português](#-mentoriaflow-br)
 
 ---
 
